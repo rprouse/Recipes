@@ -1,4 +1,4 @@
-# AGENT.md
+# AGENTS.md
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
@@ -49,6 +49,10 @@ Conventions that matter:
 - Drop the `> [!tip]` callout when there's no tip.
 - **Original recipes** (written from scratch, no source URL) keep `author:`, `link:` and `image:` present but blank rather than omitted, so the properties still appear in Obsidian's property editor.
 - **Never use em dashes (—) in recipe prose you write.** Use a comma, a colon, parentheses, or split the sentence. This covers the overview, steps and callouts of any note authored here. Text carried over verbatim from a downloaded recipe keeps whatever punctuation the source used.
+
+## Planned Recipe List
+
+`Planned Recipe List.md` is a list of recipes the user **plans to cook**, not recipes they plan to add to the vault. A checked box means the dish has been cooked. **Never tick an item off because its note was just created or imported.** Linking an unchecked item to its new note is fine, but leave the checkbox as `- [ ]`.
 
 ## Folder taxonomy
 
