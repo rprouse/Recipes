@@ -13,8 +13,8 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Soups/Winter Squash and Rice Soup with Pancetta.md",
-                "mode": "source",
+                "file": "Soups/White Chicken Chili.md",
+                "mode": "preview",
                 "source": false,
                 "backlinks": true,
                 "backlinkOpts": {
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Winter Squash and Rice Soup with Pancetta"
+              "title": "White Chicken Chili"
             }
           }
         ]
@@ -167,8 +167,10 @@
   },
   "active": "b6b90ed671b34446",
   "lastOpenFiles": [
-    "All Recipes.base",
     "Planned Recipe List.md",
+    "Soups/White Chicken Chili.md",
+    "All Recipes.base",
+    "Soups/Winter Squash and Rice Soup with Pancetta.md",
     "Chicken/Sheet-Pan Red Curry Chicken With Butternut Squash.md",
     "Chicken/Baked Buffalo Wings.md",
     "Noodles/Kimchi Ramen.md",
@@ -192,7 +194,6 @@
     "Pork/Sausage and Peppers.md",
     "Chicken/Sticky Chicken and Brussels Sprouts Stir-Fry.md",
     "Vegetarian/One-Pan Dumplings With Greens.md",
-    "Sides/Broccoli Rice With Eggs.md",
     "Soups/attachments/Lasagna Soup.jpg",
     "Soups/attachments/Cheeseburger Soup.jpg",
     "Chicken/attachments/Cottage Cheese Meatballs.jpg",

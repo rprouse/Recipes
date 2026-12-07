@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "🤖",
       "📅",
       "⛺",
       "🚴",
-      "🥪",
-      "🌎"
+      "🥪"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -80,5 +80,5 @@
   "Camping": "⛺",
   "Camping.base": "⛺",
   "Websites.md": "🌎",
-  "AGENT.md": "🤖"
+  "AGENTS.md": "🤖"
 }

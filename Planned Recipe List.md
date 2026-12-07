@@ -2,6 +2,11 @@
 ### 2026-11
 - [ ] [[Salsa Macha]] 
 - [ ] [[Whole-Pan Bannock (Palaugaaq)|Bannock]] / [[Baffin-Style Pan-Fried Bannock (Palaugaaq)|Pan-Fried Bannock]]
+- [ ] [[Quick-Braised Chicken With Greens]]
+- [ ] [[Creamy One-Pot Pasta With Chicken and Mushrooms]]
+- [ ] [[Kimchi Ramen]]
+- [x] [[White Chicken Chili]]
+- [ ] [[Winter Squash and Rice Soup with Pancetta]]
 - [x] [[Crisp Gnocchi With Sausage and Peas]]
 - [x] [[Easy Chicken Tacos]]
 - [x] [[Saag Paneer]]
@@ -14,15 +19,10 @@
 - [x] [[Pad Prik King (Red Curry Chicken and Green Beans)]]
 - [x] [[Lentil Tomato Soup]]
 - [x] [[Skillet Chicken With Mushrooms and Caramelized Onions]]
-- [ ] [[Quick-Braised Chicken With Greens]]
-- [ ] [[Creamy One-Pot Pasta With Chicken and Mushrooms]]
-- [ ] [[Kimchi Ramen]]
 - [x] [[Ras el Hanout Chickpea and Spinach Stew]]
 ## 2026-10
 - [x] [[Salsa Macha]] 
 - [x] [[Sticky Chicken and Brussels Sprouts Stir-Fry]]
-
-- [ ] 
 - [x] [[Sausage and Peppers]]
 - [x] [[One-Pan Dumplings With Greens]]
 - [x] [[Lasagna Soup]]

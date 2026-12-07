@@ -1,8 +1,20 @@
 {
   "recentFiles": [
     {
-      "basename": "AGENT",
-      "path": "AGENT.md"
+      "basename": "Planned Recipe List",
+      "path": "Planned Recipe List.md"
+    },
+    {
+      "basename": "Kimchi Ramen",
+      "path": "Noodles/Kimchi Ramen.md"
+    },
+    {
+      "basename": "Quick-Braised Chicken With Greens",
+      "path": "Soups/Quick-Braised Chicken With Greens.md"
+    },
+    {
+      "basename": "Creamy One-Pot Pasta With Chicken and Mushrooms",
+      "path": "Pasta/Creamy One-Pot Pasta With Chicken and Mushrooms.md"
     },
     {
       "basename": "All Recipes",
@@ -13,16 +25,8 @@
       "path": "Baking/Baffin-Style Pan-Fried Bannock (Palaugaaq).md"
     },
     {
-      "basename": "Planned Recipe List",
-      "path": "Planned Recipe List.md"
-    },
-    {
       "basename": "Pad Prik King (Red Curry Chicken and Green Beans)",
       "path": "Chicken/Pad Prik King (Red Curry Chicken and Green Beans).md"
-    },
-    {
-      "basename": "Kimchi Ramen",
-      "path": "Noodles/Kimchi Ramen.md"
     },
     {
       "basename": "Whole-Pan Bannock (Palaugaaq)",
@@ -35,10 +39,6 @@
     {
       "basename": "Skillet Tortellini With Sausage and Kale",
       "path": "Pasta/Skillet Tortellini With Sausage and Kale.md"
-    },
-    {
-      "basename": "Quick-Braised Chicken With Greens",
-      "path": "Soups/Quick-Braised Chicken With Greens.md"
     },
     {
       "basename": "Creamy Lasagna Soup",

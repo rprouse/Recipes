@@ -1,5 +1,13 @@
 ---
-tags: [soups, easy, great-leftovers, one-pot, quick, weeknight, cooked]
+tags:
+  - soups
+  - easy
+  - great-leftovers
+  - one-pot
+  - quick
+  - weeknight
+  - cooked
+  - make-again
 title: White Chicken Chili
 author: Lidey Heuck
 servings: 4 to 6 servings
