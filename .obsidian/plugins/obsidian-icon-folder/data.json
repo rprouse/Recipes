@@ -72,7 +72,6 @@
   },
   "Drinks": "🍹",
   "Desserts": "🍦",
-  "CLAUDE.md": "🤖",
   "All Recipes.base": "🧑‍🍳",
   "Sandwiches": "🥪",
   "Planned Recipe List.md": "📅",
@@ -80,5 +79,6 @@
   "Sports": "🚴",
   "Camping": "⛺",
   "Camping.base": "⛺",
-  "Websites.md": "🌎"
+  "Websites.md": "🌎",
+  "AGENT.md": "🤖"
 }

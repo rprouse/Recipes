@@ -1,9 +1,10 @@
 [Bring! Grocery List](https://web.getbring.com/app/lists/0)
 ### 2026-11
 - [ ] [[Salsa Macha]] 
-- [ ] [[Crisp Gnocchi With Sausage and Peas]]
-- [ ] [[Easy Chicken Tacos]]
-- [ ] [[Saag Paneer]]
+- [ ] [[Whole-Pan Bannock (Palaugaaq)|Bannock]] / [[Baffin-Style Pan-Fried Bannock (Palaugaaq)|Pan-Fried Bannock]]
+- [x] [[Crisp Gnocchi With Sausage and Peas]]
+- [x] [[Easy Chicken Tacos]]
+- [x] [[Saag Paneer]]
 - [x] [[Creamy Lasagna Soup]]
 - [x] [[Lemony Greek Chicken, Spinach and Potato Stew]]
 - [x] [[Mattar Paneer (Peas and Paneer in Spiced Tomato Gravy)]]

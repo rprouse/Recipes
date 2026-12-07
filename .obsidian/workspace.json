@@ -36,25 +36,10 @@
           {
             "id": "014c7c389d89d5d4",
             "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "bases",
-              "state": {
-                "file": "All Recipes.base",
-                "viewName": "All Recipes"
-              },
-              "pinned": true,
-              "icon": "lucide-layout-grid",
-              "title": "All Recipes"
-            }
-          },
-          {
-            "id": "3fca352b9bb4900f",
-            "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pasta/Skillet Tortellini With Sausage and Kale.md",
+                "file": "AGENT.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -69,82 +54,11 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Skillet Tortellini With Sausage and Kale"
-            }
-          },
-          {
-            "id": "1099244f972fed81",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Noodles/Peanut Noodles With Spicy Tofu.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Peanut Noodles With Spicy Tofu"
-            }
-          },
-          {
-            "id": "dc8e208c08587371",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Chicken/Pad Prik King (Red Curry Chicken and Green Beans).md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Pad Prik King (Red Curry Chicken and Green Beans)"
-            }
-          },
-          {
-            "id": "cc4b4ab7f6ddecde",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Noodles/Kimchi Ramen.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Kimchi Ramen"
+              "title": "AGENT"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -313,15 +227,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a01f0dc5c3bc8943",
+  "active": "014c7c389d89d5d4",
   "lastOpenFiles": [
-    "Noodles/Kimchi Ramen.md",
+    "All Recipes.base",
+    "Baking/Baffin-Style Pan-Fried Bannock (Palaugaaq).md",
     "Planned Recipe List.md",
     "Chicken/Pad Prik King (Red Curry Chicken and Green Beans).md",
+    "Noodles/Kimchi Ramen.md",
+    "Baking/Whole-Pan Bannock (Palaugaaq).md",
     "Noodles/Peanut Noodles With Spicy Tofu.md",
     "Pasta/Skillet Tortellini With Sausage and Kale.md",
     "Soups/Quick-Braised Chicken With Greens.md",
-    "All Recipes.base",
     "Soups/Creamy Lasagna Soup.md",
     "Vegetarian/Mattar Paneer (Peas and Paneer in Spiced Tomato Gravy).md",
     "Soups/Lemony Greek Chicken, Spinach and Potato Stew.md",
@@ -339,9 +255,6 @@
     "Beef/Beef, Asparagus and Tofu Stir-Fry.md",
     "Sides/Broccoli Rice With Eggs.md",
     "Soups/Lasagna Soup.md",
-    "Chicken/Chicken and Chickpea Tray Bake.md",
-    "Breakfast/Breakfast Burritos.md",
-    "Baking/Banana Bread.md",
     "Soups/Cheeseburger Soup.md.tmp.11656.8847e8983c87",
     "Chicken/Cottage Cheese Meatballs.md.tmp.11656.c21d3b82df68",
     "Soups/attachments/Cheeseburger Soup.jpg",

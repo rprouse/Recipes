@@ -1,5 +1,8 @@
 ---
-tags: [chicken]
+tags:
+  - chicken
+  - cooked
+  - make-again
 title: Baked Buffalo Wings
 author: Ali Slagle
 servings: 4 servings

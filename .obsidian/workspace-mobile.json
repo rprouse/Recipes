@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Vegetarian/Saag Paneer.md",
+                "file": "Soups/Winter Squash and Rice Soup with Pancetta.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Saag Paneer"
+              "title": "Winter Squash and Rice Soup with Pancetta"
             }
           }
         ]
@@ -47,7 +47,7 @@
           "type": "file-explorer",
           "state": {
             "sortOrder": "alphabetical",
-            "autoReveal": false,
+            "autoReveal": true,
             "showSearch": false,
             "searchQuery": ""
           },
@@ -113,7 +113,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Soups/Lentil Tomato Soup.md",
+            "file": "Vegetarian/Saag Paneer.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -167,9 +167,15 @@
   },
   "active": "b6b90ed671b34446",
   "lastOpenFiles": [
+    "All Recipes.base",
     "Planned Recipe List.md",
-    "Mexican/Easy Chicken Tacos.md",
+    "Chicken/Sheet-Pan Red Curry Chicken With Butternut Squash.md",
+    "Chicken/Baked Buffalo Wings.md",
+    "Noodles/Kimchi Ramen.md",
+    "Chicken/Buffalo Chicken Wings.md",
+    "Vegetarian/Saag Paneer.md",
     "Pasta/Crisp Gnocchi With Sausage and Peas.md",
+    "Mexican/Easy Chicken Tacos.md",
     "Soups/Quick-Braised Chicken With Greens.md",
     "Soups/Lentil Tomato Soup.md",
     "Chicken/Skillet Chicken With Mushrooms and Caramelized Onions.md",
@@ -178,8 +184,6 @@
     "Pasta/Skillet Tortellini With Sausage and Kale.md",
     "Chicken/Pad Prik King (Red Curry Chicken and Green Beans).md",
     "Noodles/Peanut Noodles With Spicy Tofu.md",
-    "Chicken/Sheet-Pan Red Curry Chicken With Butternut Squash.md",
-    "All Recipes.base",
     "Chicken/Sheet-Pan Chicken With Black Beans and Squash.md",
     "Pasta/Spicy Butternut Squash Pasta With Spinach.md",
     "Vegetarian/Mattar Paneer (Peas and Paneer in Spiced Tomato Gravy).md",
@@ -189,14 +193,9 @@
     "Chicken/Sticky Chicken and Brussels Sprouts Stir-Fry.md",
     "Vegetarian/One-Pan Dumplings With Greens.md",
     "Sides/Broccoli Rice With Eggs.md",
-    "Soups/Lasagna Soup.md",
     "Soups/attachments/Lasagna Soup.jpg",
     "Soups/attachments/Cheeseburger Soup.jpg",
     "Chicken/attachments/Cottage Cheese Meatballs.jpg",
-    "Soups/Cheeseburger Soup.md",
-    "Chicken/Cottage Cheese Meatballs.md",
-    "Baking/Banana Bread.md",
-    "Pasta/Crispy Gnocchi With Spinach and Feta.md",
     "Untitled",
     "Reference/attachments/mother_sauces.png",
     "Reference/attachments",

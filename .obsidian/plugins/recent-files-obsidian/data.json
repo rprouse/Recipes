@@ -1,16 +1,32 @@
 {
   "recentFiles": [
     {
+      "basename": "AGENT",
+      "path": "AGENT.md"
+    },
+    {
+      "basename": "All Recipes",
+      "path": "All Recipes.base"
+    },
+    {
+      "basename": "Baffin-Style Pan-Fried Bannock (Palaugaaq)",
+      "path": "Baking/Baffin-Style Pan-Fried Bannock (Palaugaaq).md"
+    },
+    {
       "basename": "Planned Recipe List",
       "path": "Planned Recipe List.md"
+    },
+    {
+      "basename": "Pad Prik King (Red Curry Chicken and Green Beans)",
+      "path": "Chicken/Pad Prik King (Red Curry Chicken and Green Beans).md"
     },
     {
       "basename": "Kimchi Ramen",
       "path": "Noodles/Kimchi Ramen.md"
     },
     {
-      "basename": "Pad Prik King (Red Curry Chicken and Green Beans)",
-      "path": "Chicken/Pad Prik King (Red Curry Chicken and Green Beans).md"
+      "basename": "Whole-Pan Bannock (Palaugaaq)",
+      "path": "Baking/Whole-Pan Bannock (Palaugaaq).md"
     },
     {
       "basename": "Peanut Noodles With Spicy Tofu",
@@ -23,10 +39,6 @@
     {
       "basename": "Quick-Braised Chicken With Greens",
       "path": "Soups/Quick-Braised Chicken With Greens.md"
-    },
-    {
-      "basename": "All Recipes",
-      "path": "All Recipes.base"
     },
     {
       "basename": "Creamy Lasagna Soup",
@@ -187,18 +199,6 @@
     {
       "basename": "Homemade Hamburger Helper",
       "path": "Pasta/Homemade Hamburger Helper.md"
-    },
-    {
-      "basename": "Stir-Fried Cumin Green Beans and Chicken",
-      "path": "Chicken/Stir-Fried Cumin Green Beans and Chicken.md"
-    },
-    {
-      "basename": "Simple Pad Thai",
-      "path": "Noodles/Simple Pad Thai.md"
-    },
-    {
-      "basename": "Lime Chicken Fajitas",
-      "path": "Mexican/Lime Chicken Fajitas.md"
     }
   ],
   "omittedPaths": [],
