@@ -1,4 +1,6 @@
 [Bring! Grocery List](https://web.getbring.com/app/lists/0)
+## 2026-12
+- [ ] [[30-Minute Sweet Potato Chili]]
 ### 2026-11
 - [ ] [[Salsa Macha]] 
 - [ ] [[Whole-Pan Bannock (Palaugaaq)|Bannock]] / [[Baffin-Style Pan-Fried Bannock (Palaugaaq)|Pan-Fried Bannock]]
@@ -114,4 +116,4 @@
 - [ ] [[Egg Muffins]]
 - [ ] [[Corn and Jalapeño Egg Bites]]
 - [ ] [[Perfect Microwave Poached Eggs]]
-- [ ] [[Perfect Boiled Eggs]
+- [ ] [[Perfect Boiled Eggs]]
