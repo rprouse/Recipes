@@ -5,6 +5,14 @@
       "path": "Planned Recipe List.md"
     },
     {
+      "basename": "Whole-Pan Bannock (Palaugaaq)",
+      "path": "Baking/Whole-Pan Bannock (Palaugaaq).md"
+    },
+    {
+      "basename": "Baffin-Style Pan-Fried Bannock (Palaugaaq)",
+      "path": "Baking/Baffin-Style Pan-Fried Bannock (Palaugaaq).md"
+    },
+    {
       "basename": "Kimchi Ramen",
       "path": "Noodles/Kimchi Ramen.md"
     },
@@ -21,16 +29,8 @@
       "path": "All Recipes.base"
     },
     {
-      "basename": "Baffin-Style Pan-Fried Bannock (Palaugaaq)",
-      "path": "Baking/Baffin-Style Pan-Fried Bannock (Palaugaaq).md"
-    },
-    {
       "basename": "Pad Prik King (Red Curry Chicken and Green Beans)",
       "path": "Chicken/Pad Prik King (Red Curry Chicken and Green Beans).md"
-    },
-    {
-      "basename": "Whole-Pan Bannock (Palaugaaq)",
-      "path": "Baking/Whole-Pan Bannock (Palaugaaq).md"
     },
     {
       "basename": "Peanut Noodles With Spicy Tofu",

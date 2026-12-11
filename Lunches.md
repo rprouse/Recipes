@@ -2,6 +2,8 @@ Quick noodle dishes to make at lunch.
 
 ### Brothy Ramen
 - [[Kimchi Ramen]]
+- [[10-Minute Instant Ramen]]
+- [[Instant Ramen With Chili Crisp Egg]]
 - [[Ramen]]
 - [[Cream Cheese Ramen]]
 - [[Homemade Cup Noodles]]
@@ -9,6 +11,7 @@ Quick noodle dishes to make at lunch.
 
 ### Saucy Ramen
 - [[Stir-Fried Garlic Egg Ramen]]
+- [[Spicy Chili Crisp Ramen Noodles]]
 - [[Cacio e Pepe Ramen]]
 
 ### Other Quick Noodles

@@ -32,6 +32,54 @@
               "icon": "lucide-file",
               "title": "Planned Recipe List"
             }
+          },
+          {
+            "id": "cd4a9ff700d02b47",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Baking/Whole-Pan Bannock (Palaugaaq).md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Whole-Pan Bannock (Palaugaaq)"
+            }
+          },
+          {
+            "id": "ebc8f6976b75124c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Baking/Baffin-Style Pan-Fried Bannock (Palaugaaq).md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Baffin-Style Pan-Fried Bannock (Palaugaaq)"
+            }
           }
         ]
       }
@@ -180,8 +228,8 @@
             "state": {
               "type": "git-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "git-view"
+              "icon": "git-pull-request",
+              "title": "Source Control"
             }
           }
         ],
@@ -204,8 +252,10 @@
   },
   "active": "a01f0dc5c3bc8943",
   "lastOpenFiles": [
-    "Noodles/Kimchi Ramen.md",
+    "Baking/Whole-Pan Bannock (Palaugaaq).md",
+    "Baking/Baffin-Style Pan-Fried Bannock (Palaugaaq).md",
     "Planned Recipe List.md",
+    "Noodles/Kimchi Ramen.md",
     "Soups/Quick-Braised Chicken With Greens.md",
     "Pasta/Creamy One-Pot Pasta With Chicken and Mushrooms.md",
     "AGENTS.md",
@@ -213,9 +263,7 @@
     "AGENT.md.tmp.52056.8aab09d50617",
     "AGENT.md",
     "All Recipes.base",
-    "Baking/Baffin-Style Pan-Fried Bannock (Palaugaaq).md",
     "Chicken/Pad Prik King (Red Curry Chicken and Green Beans).md",
-    "Baking/Whole-Pan Bannock (Palaugaaq).md",
     "Noodles/Peanut Noodles With Spicy Tofu.md",
     "Pasta/Skillet Tortellini With Sausage and Kale.md",
     "Soups/Creamy Lasagna Soup.md",
