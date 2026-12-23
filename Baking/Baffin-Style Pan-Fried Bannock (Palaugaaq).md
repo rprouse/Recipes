@@ -1,5 +1,11 @@
 ---
-tags: [baking, bread, cast-iron, fried, quick-bread]
+tags:
+  - baking
+  - bread
+  - cast-iron
+  - fried
+  - quick-bread
+  - cooked
 title: Baffin-Style Pan-Fried Bannock (Palaugaaq)
 author:
 servings: about 10 pieces

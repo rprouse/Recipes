@@ -1,8 +1,16 @@
 {
   "recentFiles": [
     {
+      "basename": "Sheet-Pan Scallion Chicken With Bok Choy",
+      "path": "Chicken/Sheet-Pan Scallion Chicken With Bok Choy.md"
+    },
+    {
       "basename": "Planned Recipe List",
       "path": "Planned Recipe List.md"
+    },
+    {
+      "basename": "30-Minute Sweet Potato Chili",
+      "path": "Soups/30-Minute Sweet Potato Chili.md"
     },
     {
       "basename": "Whole-Pan Bannock (Palaugaaq)",
@@ -191,14 +199,6 @@
     {
       "basename": "Chicken Shawarma Sheet-Pan Dinner",
       "path": "Chicken/Chicken Shawarma Sheet-Pan Dinner.md"
-    },
-    {
-      "basename": "Sheet-Pan Chicken Chilaquiles",
-      "path": "Mexican/Sheet-Pan Chicken Chilaquiles.md"
-    },
-    {
-      "basename": "Homemade Hamburger Helper",
-      "path": "Pasta/Homemade Hamburger Helper.md"
     }
   ],
   "omittedPaths": [],

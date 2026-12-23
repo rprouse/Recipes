@@ -1,5 +1,16 @@
 ---
-tags: [soups, vegetarian, chili, quick, weeknight, one-pot, make-ahead, fall, winter]
+tags:
+  - soups
+  - vegetarian
+  - chili
+  - quick
+  - weeknight
+  - one-pot
+  - make-ahead
+  - fall
+  - winter
+  - cooked
+  - make-again
 title: 30-Minute Sweet Potato Chili
 author: Rochelle Bilow
 servings: 6 to 8 servings

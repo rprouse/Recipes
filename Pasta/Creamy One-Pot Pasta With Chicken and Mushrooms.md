@@ -1,5 +1,12 @@
 ---
-tags: [pasta, chicken, mushroom, one-pot, italian, kid-friendly]
+tags:
+  - pasta
+  - chicken
+  - mushroom
+  - one-pot
+  - italian
+  - kid-friendly
+  - cooked
 title: Creamy One-Pot Pasta With Chicken and Mushrooms
 author: Mark Bittman
 servings: 4 servings

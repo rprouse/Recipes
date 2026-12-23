@@ -1,15 +1,20 @@
 [Bring! Grocery List](https://web.getbring.com/app/lists/0)
 ## 2026-12
-- [ ] [[30-Minute Sweet Potato Chili]]
-### 2026-11
+- [ ] [[No-Bake Cheesecake]]
+- [ ] [[Lemon Curd]]
+- [ ] [[Blueberry Compote]]
+- [x] [[30-Minute Sweet Potato Chili]]
+- [x] [[Lentil Tomato Soup]]
 - [ ] [[Salsa Macha]] 
-- [ ] [[Whole-Pan Bannock (Palaugaaq)|Bannock]] / [[Baffin-Style Pan-Fried Bannock (Palaugaaq)|Pan-Fried Bannock]]
+- [ ] [[Sheet-Pan Scallion Chicken With Bok Choy]]
+- [x] [[Whole-Pan Bannock (Palaugaaq)|Bannock]] / [[Baffin-Style Pan-Fried Bannock (Palaugaaq)|Pan-Fried Bannock]]
 - [ ] [[Quick-Braised Chicken With Greens]]
-- [ ] [[Creamy One-Pot Pasta With Chicken and Mushrooms]]
-- [ ] [[Kimchi Ramen]]
+- [x] [[Creamy One-Pot Pasta With Chicken and Mushrooms]]
+- [x] [[Kimchi Ramen]]
 - [x] [[White Chicken Chili]]
-- [ ] [[Winter Squash and Rice Soup with Pancetta]]
+- [x] [[Winter Squash and Rice Soup with Pancetta]]
 - [x] [[Crisp Gnocchi With Sausage and Peas]]
+### 2026-11
 - [x] [[Easy Chicken Tacos]]
 - [x] [[Saag Paneer]]
 - [x] [[Creamy Lasagna Soup]]
