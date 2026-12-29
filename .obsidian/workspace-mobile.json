@@ -13,10 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Chicken/Sheet-Pan Scallion Chicken With Bok Choy.md",
+                "file": "Desserts/No-Bake Cheesecake.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -28,7 +30,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Sheet-Pan Scallion Chicken With Bok Choy"
+              "title": "No-Bake Cheesecake"
             }
           }
         ]
@@ -167,7 +169,12 @@
   },
   "active": "b6b90ed671b34446",
   "lastOpenFiles": [
+    "Sides/Blueberry Compote.md",
+    "Desserts/No-Bake Cheesecake.md",
+    "Sides/Lemon Curd.md",
     "Planned Recipe List.md",
+    "Desserts/5-Minute Chocolate Raspberry Mug Cake for Two.md",
+    "Chicken/Sheet-Pan Scallion Chicken With Bok Choy.md",
     "Pasta/Creamy One-Pot Pasta With Chicken and Mushrooms.md",
     "Soups/Lentil Tomato Soup.md",
     "Baking/Baffin-Style Pan-Fried Bannock (Palaugaaq).md",
@@ -190,11 +197,6 @@
     "Pasta/Skillet Tortellini With Sausage and Kale.md",
     "Chicken/Pad Prik King (Red Curry Chicken and Green Beans).md",
     "Noodles/Peanut Noodles With Spicy Tofu.md",
-    "Chicken/Sheet-Pan Chicken With Black Beans and Squash.md",
-    "Pasta/Spicy Butternut Squash Pasta With Spinach.md",
-    "Vegetarian/Mattar Paneer (Peas and Paneer in Spiced Tomato Gravy).md",
-    "Soups/Creamy Lasagna Soup.md",
-    "Soups/Lemony Greek Chicken, Spinach and Potato Stew.md",
     "Soups/attachments/Lasagna Soup.jpg",
     "Soups/attachments/Cheeseburger Soup.jpg",
     "Chicken/attachments/Cottage Cheese Meatballs.jpg",
