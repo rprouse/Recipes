@@ -1,5 +1,14 @@
 ---
-tags: [sides, sauce, lemon, dessert, breakfast, vegetarian, make-ahead]
+tags:
+  - sides
+  - sauce
+  - lemon
+  - dessert
+  - breakfast
+  - vegetarian
+  - make-ahead
+  - cooked
+  - make-again
 title: Lemon Curd
 author: Sally McKenney
 servings: 1 – 1.5 cups

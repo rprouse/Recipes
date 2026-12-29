@@ -1,5 +1,14 @@
 ---
-tags: [sides, sauce, blueberry, breakfast, dessert, quick, make-ahead]
+tags:
+  - sides
+  - sauce
+  - blueberry
+  - breakfast
+  - dessert
+  - quick
+  - make-ahead
+  - cooked
+  - make-again
 title: Blueberry Compote
 author: Jeanine Donofrio
 servings: 4 servings

@@ -1,5 +1,5 @@
 ---
-tags: [desserts, mousse, lemon, blueberry, no-bake, make-ahead, vegetarian]
+tags: [desserts, mousse, lemon, blueberry, no-bake, make-ahead, vegetarian, cooked, make-again]
 title: Lemon Cream Cheese Mousse
 author:
 servings:
