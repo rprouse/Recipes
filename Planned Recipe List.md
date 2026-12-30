@@ -1,8 +1,8 @@
 [Bring! Grocery List](https://web.getbring.com/app/lists/0)
 ## 2026-12
 - [ ] [[No-Bake Cheesecake]]
-- [ ] [[Lemon Curd]]
-- [ ] [[Blueberry Compote]]
+- [x] [[Lemon Curd]]
+- [x] [[Blueberry Compote]]
 - [x] [[30-Minute Sweet Potato Chili]]
 - [x] [[Lentil Tomato Soup]]
 - [ ] [[Salsa Macha]] 
