@@ -17,7 +17,9 @@
                 "file": "Planned Recipe List.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -34,15 +36,17 @@
             }
           },
           {
-            "id": "ee80c6f1bc60dbbc",
+            "id": "217a23a06db1b3ec",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Soups/30-Minute Sweet Potato Chili.md",
+                "file": "Snacks/Whipped Goat Cheese With Fig and Walnut.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -54,35 +58,10 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "30-Minute Sweet Potato Chili"
-            }
-          },
-          {
-            "id": "476dc3be4b05cc2e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Chicken/Sheet-Pan Scallion Chicken With Bok Choy.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Sheet-Pan Scallion Chicken With Bok Choy"
+              "title": "Whipped Goat Cheese With Fig and Walnut"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -251,37 +230,37 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "476dc3be4b05cc2e",
+  "active": "a01f0dc5c3bc8943",
   "lastOpenFiles": [
-    "Planned Recipe List.md",
-    "Soups/30-Minute Sweet Potato Chili.md",
-    "Baking/Whole-Pan Bannock (Palaugaaq).md",
-    "Baking/Baffin-Style Pan-Fried Bannock (Palaugaaq).md",
-    "Noodles/Kimchi Ramen.md",
-    "Soups/Quick-Braised Chicken With Greens.md",
-    "Pasta/Creamy One-Pot Pasta With Chicken and Mushrooms.md",
-    "AGENTS.md",
+    "Snacks/Whipped Goat Cheese With Fig and Walnut.md",
+    "Snacks/Whipped Feta With Pistachios and Hot Honey.md",
+    "Snacks/Whipped Feta Dip.md",
+    "Snacks/Whipped Feta Dip With Brown Butter, Dates, and Pine Nuts.md",
+    "Sides/Cranberry and Walnut Relish.md",
+    "Sides/Greek Goddess Dip.md",
+    "Sides/Green Goddess Dressing.md",
+    "Sides/Classic Guacamole.md",
+    "Sides/Chile Crisp.md",
+    "Sides/Carrot-Ginger Dressing.md",
+    "Sides/Bacon-Onion Jam.md",
+    "Desserts/Lemon Curd.md",
+    "Sides/Peanut Sauce.md",
+    "Sides/Pico de Gallo.md",
+    "Sides/Salsa Macha.md",
+    "Sides/The Best Brussels Sprouts Recipe.md",
+    "Sides/The Store’s Green Dip.md",
+    "Sides/Traditional Toum (Lebanese Garlic Sauce).md",
+    "Snacks/Warm Olives with Za'atar.md",
+    "Sides/Kimchi.md",
+    "Snacks/Baked Feta With Honey.md",
+    "Snacks/Cheddar Scallion Dip.md",
+    "Snacks/Charcuterie Board Ideas.md",
+    "Snacks/Chaat Party.md",
+    "Snacks/Tamarind Spiced Nuts With Mint.md",
+    "Snacks/Stuffed Jalapeños.md",
     "sedCgo6Ks",
     "AGENT.md.tmp.52056.8aab09d50617",
-    "AGENT.md",
     "All Recipes.base",
-    "Chicken/Pad Prik King (Red Curry Chicken and Green Beans).md",
-    "Noodles/Peanut Noodles With Spicy Tofu.md",
-    "Pasta/Skillet Tortellini With Sausage and Kale.md",
-    "Soups/Creamy Lasagna Soup.md",
-    "Vegetarian/Mattar Paneer (Peas and Paneer in Spiced Tomato Gravy).md",
-    "Soups/Lemony Greek Chicken, Spinach and Potato Stew.md",
-    "Chicken/Sheet-Pan Red Curry Chicken With Butternut Squash.md",
-    "Soups/Smoky Black Bean and Sweet Potato Chili.md",
-    "Chicken/Creamy Tuscan Chicken.md",
-    "Chicken/Chicken Fricassee.md",
-    "Noodles/Peanut Butter Noodles.md",
-    "Vegetarian/One-Pan Dumplings With Greens.md",
-    "Pork/Sausage and Peppers.md",
-    "Chicken/Oyakodon (Japanese Chicken and Egg Rice Bowl).md",
-    "Chicken/Oyakodon (Chicken and Egg Rice Bowl).md",
-    "Chicken/Sticky Chicken and Brussels Sprouts Stir-Fry.md",
-    "Chicken/Chicken With Garlic-Chili-Ginger Sauce.md",
     "Soups/Cheeseburger Soup.md.tmp.11656.8847e8983c87",
     "Chicken/Cottage Cheese Meatballs.md.tmp.11656.c21d3b82df68",
     "Soups/attachments/Cheeseburger Soup.jpg",

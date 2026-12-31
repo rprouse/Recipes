@@ -1,14 +1,19 @@
 [Bring! Grocery List](https://web.getbring.com/app/lists/0)
+## 2027-01
+- [ ] [[Salsa Macha]] 
+- [ ] [[Quick-Braised Chicken With Greens]]
+- [ ] [[Eleven Madison Park Granola]]
+- [ ] [[Toasted Muesli]]
 ## 2026-12
-- [ ] [[No-Bake Cheesecake]]
+- [ ] [[Whipped Goat Cheese With Fig and Walnut]]
+- [ ] [[Whipped Feta With Pistachios and Hot Honey]]
+- [x] [[No-Bake Cheesecake]]
 - [x] [[Lemon Curd]]
 - [x] [[Blueberry Compote]]
 - [x] [[30-Minute Sweet Potato Chili]]
 - [x] [[Lentil Tomato Soup]]
-- [ ] [[Salsa Macha]] 
-- [ ] [[Sheet-Pan Scallion Chicken With Bok Choy]]
+- [x] [[Sheet-Pan Scallion Chicken With Bok Choy]]
 - [x] [[Whole-Pan Bannock (Palaugaaq)|Bannock]] / [[Baffin-Style Pan-Fried Bannock (Palaugaaq)|Pan-Fried Bannock]]
-- [ ] [[Quick-Braised Chicken With Greens]]
 - [x] [[Creamy One-Pot Pasta With Chicken and Mushrooms]]
 - [x] [[Kimchi Ramen]]
 - [x] [[White Chicken Chili]]

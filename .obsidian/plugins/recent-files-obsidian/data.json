@@ -1,16 +1,184 @@
 {
   "recentFiles": [
     {
-      "basename": "Sheet-Pan Scallion Chicken With Bok Choy",
-      "path": "Chicken/Sheet-Pan Scallion Chicken With Bok Choy.md"
-    },
-    {
       "basename": "Planned Recipe List",
       "path": "Planned Recipe List.md"
     },
     {
+      "basename": "Whipped Goat Cheese With Fig and Walnut",
+      "path": "Snacks/Whipped Goat Cheese With Fig and Walnut.md"
+    },
+    {
+      "basename": "Whipped Feta With Pistachios and Hot Honey",
+      "path": "Snacks/Whipped Feta With Pistachios and Hot Honey.md"
+    },
+    {
+      "basename": "Whipped Feta Dip",
+      "path": "Snacks/Whipped Feta Dip.md"
+    },
+    {
+      "basename": "Whipped Feta Dip With Brown Butter, Dates, and Pine Nuts",
+      "path": "Snacks/Whipped Feta Dip With Brown Butter, Dates, and Pine Nuts.md"
+    },
+    {
+      "basename": "Cranberry and Walnut Relish",
+      "path": "Sides/Cranberry and Walnut Relish.md"
+    },
+    {
+      "basename": "Greek Goddess Dip",
+      "path": "Sides/Greek Goddess Dip.md"
+    },
+    {
+      "basename": "Green Goddess Dressing",
+      "path": "Sides/Green Goddess Dressing.md"
+    },
+    {
+      "basename": "Classic Guacamole",
+      "path": "Sides/Classic Guacamole.md"
+    },
+    {
+      "basename": "Chile Crisp",
+      "path": "Sides/Chile Crisp.md"
+    },
+    {
+      "basename": "Carrot-Ginger Dressing",
+      "path": "Sides/Carrot-Ginger Dressing.md"
+    },
+    {
+      "basename": "Bacon-Onion Jam",
+      "path": "Sides/Bacon-Onion Jam.md"
+    },
+    {
+      "basename": "Lemon Curd",
+      "path": "Desserts/Lemon Curd.md"
+    },
+    {
+      "basename": "Peanut Sauce",
+      "path": "Sides/Peanut Sauce.md"
+    },
+    {
+      "basename": "Pico de Gallo",
+      "path": "Sides/Pico de Gallo.md"
+    },
+    {
+      "basename": "Salsa Macha",
+      "path": "Sides/Salsa Macha.md"
+    },
+    {
+      "basename": "The Best Brussels Sprouts Recipe",
+      "path": "Sides/The Best Brussels Sprouts Recipe.md"
+    },
+    {
+      "basename": "The Store’s Green Dip",
+      "path": "Sides/The Store’s Green Dip.md"
+    },
+    {
+      "basename": "Traditional Toum (Lebanese Garlic Sauce)",
+      "path": "Sides/Traditional Toum (Lebanese Garlic Sauce).md"
+    },
+    {
+      "basename": "Warm Olives with Za'atar",
+      "path": "Snacks/Warm Olives with Za'atar.md"
+    },
+    {
+      "basename": "Kimchi",
+      "path": "Sides/Kimchi.md"
+    },
+    {
+      "basename": "Baked Feta With Honey",
+      "path": "Snacks/Baked Feta With Honey.md"
+    },
+    {
+      "basename": "Cheddar Scallion Dip",
+      "path": "Snacks/Cheddar Scallion Dip.md"
+    },
+    {
+      "basename": "Charcuterie Board Ideas",
+      "path": "Snacks/Charcuterie Board Ideas.md"
+    },
+    {
+      "basename": "Chaat Party",
+      "path": "Snacks/Chaat Party.md"
+    },
+    {
+      "basename": "Tamarind Spiced Nuts With Mint",
+      "path": "Snacks/Tamarind Spiced Nuts With Mint.md"
+    },
+    {
+      "basename": "Stuffed Jalapeños",
+      "path": "Snacks/Stuffed Jalapeños.md"
+    },
+    {
+      "basename": "Sour Cream and Roasted Red Onion Dip",
+      "path": "Snacks/Sour Cream and Roasted Red Onion Dip.md"
+    },
+    {
+      "basename": "Savory Caesar Dip",
+      "path": "Snacks/Savory Caesar Dip.md"
+    },
+    {
+      "basename": "Rosemary Spiced Nuts",
+      "path": "Snacks/Rosemary Spiced Nuts.md"
+    },
+    {
+      "basename": "Roasted Garlic and White Bean Dip With Rosemary",
+      "path": "Snacks/Roasted Garlic and White Bean Dip With Rosemary.md"
+    },
+    {
+      "basename": "Prosciutto, Fig and Parmesan Rolls",
+      "path": "Snacks/Prosciutto, Fig and Parmesan Rolls.md"
+    },
+    {
+      "basename": "Party Board",
+      "path": "Snacks/Party Board.md"
+    },
+    {
+      "basename": "Mozzarella in Carrozza (Fried Mozzarella Sandwiches)",
+      "path": "Snacks/Mozzarella in Carrozza (Fried Mozzarella Sandwiches).md"
+    },
+    {
+      "basename": "Jalapeño Poppers",
+      "path": "Snacks/Jalapeño Poppers.md"
+    },
+    {
+      "basename": "Everything Bagel Dip",
+      "path": "Snacks/Everything Bagel Dip.md"
+    },
+    {
+      "basename": "Dumplings With Chile Crisp",
+      "path": "Snacks/Dumplings With Chile Crisp.md"
+    },
+    {
+      "basename": "Creamy Goat Cheese, Bacon and Date Dip",
+      "path": "Snacks/Creamy Goat Cheese, Bacon and Date Dip.md"
+    },
+    {
+      "basename": "Cowboy Caviar",
+      "path": "Snacks/Cowboy Caviar.md"
+    },
+    {
+      "basename": "Colombian Beef and Potato Empanadas",
+      "path": "Snacks/Colombian Beef and Potato Empanadas.md"
+    },
+    {
+      "basename": "Coconut Granola Bars",
+      "path": "Snacks/Coconut Granola Bars.md"
+    },
+    {
+      "basename": "Cheddar-Sauerkraut Toast",
+      "path": "Snacks/Cheddar-Sauerkraut Toast.md"
+    },
+    {
+      "basename": "Baked Jalapeño Popper Dip",
+      "path": "Snacks/Baked Jalapeño Popper Dip.md"
+    },
+    {
       "basename": "30-Minute Sweet Potato Chili",
       "path": "Soups/30-Minute Sweet Potato Chili.md"
+    },
+    {
+      "basename": "Sheet-Pan Scallion Chicken With Bok Choy",
+      "path": "Chicken/Sheet-Pan Scallion Chicken With Bok Choy.md"
     },
     {
       "basename": "Whole-Pan Bannock (Palaugaaq)",
@@ -31,174 +199,6 @@
     {
       "basename": "Creamy One-Pot Pasta With Chicken and Mushrooms",
       "path": "Pasta/Creamy One-Pot Pasta With Chicken and Mushrooms.md"
-    },
-    {
-      "basename": "All Recipes",
-      "path": "All Recipes.base"
-    },
-    {
-      "basename": "Pad Prik King (Red Curry Chicken and Green Beans)",
-      "path": "Chicken/Pad Prik King (Red Curry Chicken and Green Beans).md"
-    },
-    {
-      "basename": "Peanut Noodles With Spicy Tofu",
-      "path": "Noodles/Peanut Noodles With Spicy Tofu.md"
-    },
-    {
-      "basename": "Skillet Tortellini With Sausage and Kale",
-      "path": "Pasta/Skillet Tortellini With Sausage and Kale.md"
-    },
-    {
-      "basename": "Creamy Lasagna Soup",
-      "path": "Soups/Creamy Lasagna Soup.md"
-    },
-    {
-      "basename": "Mattar Paneer (Peas and Paneer in Spiced Tomato Gravy)",
-      "path": "Vegetarian/Mattar Paneer (Peas and Paneer in Spiced Tomato Gravy).md"
-    },
-    {
-      "basename": "Lemony Greek Chicken, Spinach and Potato Stew",
-      "path": "Soups/Lemony Greek Chicken, Spinach and Potato Stew.md"
-    },
-    {
-      "basename": "Sheet-Pan Red Curry Chicken With Butternut Squash",
-      "path": "Chicken/Sheet-Pan Red Curry Chicken With Butternut Squash.md"
-    },
-    {
-      "basename": "Smoky Black Bean and Sweet Potato Chili",
-      "path": "Soups/Smoky Black Bean and Sweet Potato Chili.md"
-    },
-    {
-      "basename": "Creamy Tuscan Chicken",
-      "path": "Chicken/Creamy Tuscan Chicken.md"
-    },
-    {
-      "basename": "Chicken Fricassee",
-      "path": "Chicken/Chicken Fricassee.md"
-    },
-    {
-      "basename": "Peanut Butter Noodles",
-      "path": "Noodles/Peanut Butter Noodles.md"
-    },
-    {
-      "basename": "One-Pan Dumplings With Greens",
-      "path": "Vegetarian/One-Pan Dumplings With Greens.md"
-    },
-    {
-      "basename": "Sausage and Peppers",
-      "path": "Pork/Sausage and Peppers.md"
-    },
-    {
-      "basename": "Oyakodon (Japanese Chicken and Egg Rice Bowl)",
-      "path": "Chicken/Oyakodon (Japanese Chicken and Egg Rice Bowl).md"
-    },
-    {
-      "basename": "Oyakodon (Chicken and Egg Rice Bowl)",
-      "path": "Chicken/Oyakodon (Chicken and Egg Rice Bowl).md"
-    },
-    {
-      "basename": "Sticky Chicken and Brussels Sprouts Stir-Fry",
-      "path": "Chicken/Sticky Chicken and Brussels Sprouts Stir-Fry.md"
-    },
-    {
-      "basename": "Chicken With Garlic-Chili-Ginger Sauce",
-      "path": "Chicken/Chicken With Garlic-Chili-Ginger Sauce.md"
-    },
-    {
-      "basename": "Beef, Asparagus and Tofu Stir-Fry",
-      "path": "Beef/Beef, Asparagus and Tofu Stir-Fry.md"
-    },
-    {
-      "basename": "Broccoli Rice With Eggs",
-      "path": "Sides/Broccoli Rice With Eggs.md"
-    },
-    {
-      "basename": "Lasagna Soup",
-      "path": "Soups/Lasagna Soup.md"
-    },
-    {
-      "basename": "Chicken and Chickpea Tray Bake",
-      "path": "Chicken/Chicken and Chickpea Tray Bake.md"
-    },
-    {
-      "basename": "Breakfast Burritos",
-      "path": "Breakfast/Breakfast Burritos.md"
-    },
-    {
-      "basename": "Banana Bread",
-      "path": "Baking/Banana Bread.md"
-    },
-    {
-      "basename": "Sheet-Pan Chicken Thighs With Spicy Corn",
-      "path": "Chicken/Sheet-Pan Chicken Thighs With Spicy Corn.md"
-    },
-    {
-      "basename": "Wolfgang Puck’s Chicken Potpie",
-      "path": "Chicken/Wolfgang Puck’s Chicken Potpie.md"
-    },
-    {
-      "basename": "Chicken Souvlaki With Tzatziki Sauce and Greek Salad",
-      "path": "Chicken/Chicken Souvlaki With Tzatziki Sauce and Greek Salad.md"
-    },
-    {
-      "basename": "Shawarma-Spiced Grilled Chicken With Tahini-Yogurt Sauce",
-      "path": "Chicken/Shawarma-Spiced Grilled Chicken With Tahini-Yogurt Sauce.md"
-    },
-    {
-      "basename": "Cottage Cheese Meatballs",
-      "path": "Chicken/Cottage Cheese Meatballs.md"
-    },
-    {
-      "basename": "Crispy Gnocchi With Spinach and Feta",
-      "path": "Pasta/Crispy Gnocchi With Spinach and Feta.md"
-    },
-    {
-      "basename": "Quick Chicken Karahi (Spicy Chicken and Tomatoes With Chiles)",
-      "path": "Chicken/Quick Chicken Karahi (Spicy Chicken and Tomatoes With Chiles).md"
-    },
-    {
-      "basename": "Miso-Maple Sheet-Pan Chicken With Brussels Sprouts",
-      "path": "Chicken/Miso-Maple Sheet-Pan Chicken With Brussels Sprouts.md"
-    },
-    {
-      "basename": "Maangchi’s Cheese Buldak (Fire Chicken)",
-      "path": "Chicken/Maangchi’s Cheese Buldak (Fire Chicken).md"
-    },
-    {
-      "basename": "Easy Chicken Curry",
-      "path": "Chicken/Easy Chicken Curry.md"
-    },
-    {
-      "basename": "Dijon Chicken With Tomatoes and Scallions",
-      "path": "Chicken/Dijon Chicken With Tomatoes and Scallions.md"
-    },
-    {
-      "basename": "Chicken Burrito Bowls with Spicy Green Sauce",
-      "path": "Mexican/Chicken Burrito Bowls with Spicy Green Sauce.md"
-    },
-    {
-      "basename": "Coconut Curry Chicken Noodle Soup",
-      "path": "Soups/Coconut Curry Chicken Noodle Soup.md"
-    },
-    {
-      "basename": "Chicken and White Bean Stew",
-      "path": "Soups/Chicken and White Bean Stew.md"
-    },
-    {
-      "basename": "Chicken Marsala",
-      "path": "Chicken/Chicken Marsala.md"
-    },
-    {
-      "basename": "Linguine With Zucchini, Corn and Shrimp",
-      "path": "Pasta/Linguine With Zucchini, Corn and Shrimp.md"
-    },
-    {
-      "basename": "Quick Chicken and Dumplings",
-      "path": "Soups/Quick Chicken and Dumplings.md"
-    },
-    {
-      "basename": "Chicken Shawarma Sheet-Pan Dinner",
-      "path": "Chicken/Chicken Shawarma Sheet-Pan Dinner.md"
     }
   ],
   "omittedPaths": [],
